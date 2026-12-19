@@ -1,0 +1,6 @@
+{
+  "name": "Sakhi",
+  "description": "A safe, women-only live video calling space with instant 1-on-1 matching, private invite rooms, and calm topic lounges.",
+  "requestFramePermissions": ["camera", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
